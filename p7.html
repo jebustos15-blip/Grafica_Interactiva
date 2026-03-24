@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!--Juan Esteban Bustos Rodriguez-->
+<!--Ingenieria Electronica-->
+<!--jbustosr@unal.edu.co-->
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta lang="es">
+        <meta name="keywords" content="violin, luthier, origen violin, como hacer violin, partes violin">
+        <title>
+            Violin Blog.            
+        </title>
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-sacale=1.0, minimum-sacale=1.0"> <!--para que funcione menu responsive en dispositivo movil-->
+        <link href="estilos.css" rel="stylesheet" type="text/css"><!--llamado de archivo estilos-->
+        <link rel="stylesheet" href="fonts.css"><!--llamado de archivo fuentes para caracteres-->
+        <script src="http://code.jquery.com/jquery-latest.js"></script><!--llamado de estilo de fuente-->
+        <script src="main.js"></script><!--llamado de codigo interactivo JavaScript-->
+    </head>
+    <body>
+        <div class="menu_bar">
+            <a href="#" class="bt_menu"> <span class="icon-menu"></span> Menu</a><!--barra menú para estilo tablet o celular-->
+        </div> 
+        <a href="index.html"><center><img src="imagenes/Logo.png" alt="Logo" width="25%"></center></a> <!--logo nombre de pagina-->
+        <nav>
+            <ul class="menunavul"><!--MENÚ-->
+                <li><a class="botonMenu1" href="p1.html" target="_self"><span class="icon-book"></span> Contexto</a></li>
+                <li><a class="botonMenu2" href="p2.html" target="_self"><span class="icon-feather"></span> Origen</a></li>
+                <li class="sub_menu"><!--se realiza un submenu con hipervínculos-->
+                    <a class="botonMenu1" href="#"><span class="icon-brush"></span>Paso a paso<span class="caret icon-chevron-down"></span></a>
+                    <ul class="children">
+                        <li><a href="p4.html" target="_self">Inicio <span class="icon-bookmark"></span></a></li>
+                        <li><a href="https://www.unprofesor.com/musica/partes-del-violin-3970.html" target="_blank">Mayor información<span class="icon-bookmark"></span></a></li> 
+                    </ul>
+                </li>
+                <li><a class="botonMenu1" href="p3.html" target="_self"><span class="icon-layers"></span> Partes</a></li>
+                <li><a class="botonMenu1" href="p5.html" target="_self"><span class="icon-shop"></span> Tabla ventas</a></li>
+                <li><a class="botonMenu2" href="p7.html" target="_self"><span class="icon-map"></span> MP Luthiers </a></li>
+                <li><a class="botonMenu2" href="p6.html" target="_self"><span class="icon-network"></span> Bibliografía</a></li>       
+            </ul>
+        </nav>    
+        <center><img src="imagenes/imintro.jpg" width="100%" alt="imagen inicio"/></center> <!--logo imagen de página-->
+        <a name="inicio"></a> <!--link para volver a inicio--> 
+        <main id="content">
+            <h1>MAPA INTERACTIVO</h1>
+            <!--Elemento que contiene al mapa interactivo-->
+            <div class="mapa_UN">
+                <!--Imagen del mapa interactivo-->
+                <img class="mapa" src="imagenes/R.jpeg" alt="Mapa Europa">
+                <!--Imagen de los botones-->
+                <a href="#Info" target="_self"><img class="punto1" onclick="Punto1()" src="imagenes/play.png" alt="punto uno"></a>
+                <a href="#Info" target="_self"><img class="punto2" onclick="Punto2()" src="imagenes/play.png" alt="punto dos"></a>
+                <a href="#Info" target="_self"><img class="punto3" onclick="Punto3()" src="imagenes/play.png" alt="punto tres"></a>
+                <a href="#Info" target="_self"><img class="punto4" onclick="Punto4()" src="imagenes/play.png" alt="punto cuatro"></a>
+            </div>
+            <div class="mapa_UN">
+                <!--Párrafo con información sobre el lugar seleccionado del mapa interactivo. Cambia su contenido (imagen y texto) al interactuar con el mapa para brindar mayor información-->
+                <p id="Info">
+                    <img class="imgM2" src="imagenes/stradivari.jpg" alt="Boton"><br><br>
+                    Bienvenido a Europa la cuna de los luthieres más reconocidos en la historia de la fabricación de violines, por favor haga clic en los pequeños botones que se muestran en el mapa para conocer un poco más acerca de los mejores y sus orígenes.
+                </p>
+            </div> 
+        </main>
+        <footer><!--pie de página-->
+            &copy; Juan Esteban Bustos 2023
+        </footer>
+    </body>
+</html>
+
+<!--ventana emergente preguntando medida de brazo-->
+<!--segun la medida boton para mandar a tabla de ventas con respectivas medidas -->
+<!--revelar texto informativo moviendo una foto-->
+<!--agregar otro menu al menu-->
+<!--mapa interactivo-->

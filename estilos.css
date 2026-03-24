@@ -1,0 +1,423 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Phudu:wght@500&display=swap'); /*impotar fuente en específico*/
+@import url('https://fonts.googleapis.com/css2?family=Alegreya&display=swap');
+
+/*Juan Esteban Bustos Rodriguez*/
+/*Ingenieria Electronica*/
+/*jbustosr@unal.edu.co*/
+/*etiqueta(body), id(#), class(.)*/
+.imgM {
+	max-width: 30%;
+	float:right;
+	margin:2%;
+	border: 1px solid #FFFFFF;
+	box-shadow:1px 1px 4px black;
+}
+.imgM2 {
+	max-width: 20%;
+	float:right;
+	margin:2%;
+	border: 1px solid #FFFFFF;
+	box-shadow:1px 1px 4px black;
+    
+}
+.mapa_UN {
+	position:relative; 
+	font-size:1.15em;
+	color:#000000;
+	background-color:#DDDDDD;
+	border: 3px solid #AAAAAA;
+	box-shadow:2px 2px 5px black;
+	width: 90%;
+	padding: 1%;
+	margin:auto;
+    margin-bottom:15px;
+	display:block;
+}
+.mapa {
+	width: 98%;
+	display: block;
+	margin: auto;
+}
+.punto1 {
+	position:absolute;
+	z-index:2;
+	width:4%;
+	bottom:32%;
+	left:40%;
+}
+.punto2 {
+	position:absolute;
+	z-index:2;
+	width:4%;
+	bottom:28%;
+	left:45%;
+}
+.punto3 {
+	position:absolute;
+	z-index:2;
+	width:4%;
+	bottom:22%;
+	left:50%;
+}
+.punto4 {
+	position:absolute;
+	z-index:2;
+	width:4%;
+	bottom:36%;
+	left:32%;
+}
+h1{    
+    font-family: 'Phudu';   /*tipo de letra*/
+    font-weight: 600;       /*grosor de letra*/
+    text-align: center;     /*centrar texto*/
+}
+h2{
+    font-family: 'Phudu', cursive; /*tipo de fuente según disponibilidad*/
+    font-weight: 600; /*tamaño de fuente*/
+}
+h3{
+    font-family: 'Phudu', cursive; /*tipo de fuente según disponibilidad*/
+    font-weight: 500; /*tamaño de fuente*/
+}
+header{ /*estilo cabecera*/
+    width: 100%; /*ancho de margen del header*/
+    background: rgba(87, 50, 1, 0.137);  /*color de fondo*/
+    text-align: center;     /*texto centrado*/
+    height: 70px;           /*ancho vertical*/
+    line-height: 25px;      /*alineacion Horizontal de texto*/
+    border-top: 4px solid rgb(71, 2, 2);   /*grosor y color de borde del header en la parte superior*/ 
+}
+body{ /*estilo página*/
+    background: rgba(87, 50, 1, 0.106);    /*color de fondo*/
+    font-family: 'Alegreya', serif; /*tipo de letra*/
+    font-weight: normal; /*escala de fuente*/
+}
+a{ /*estilo hipervínculo*/
+	color: rgb(71, 2, 2); /*color de links*/
+	text-decoration:none; /* para que no subraye los vínculos */ 
+}
+p{ /*estilo parrafos*/
+    font-size: large; /*tamaño de fuente*/
+    justify-content: center; /*justificado los parrafos*/
+}
+a:hover {    /* indica el estilo cuando el cursor está sobre el elemento */ 
+	color: rgba(161, 248, 252, 0.797);
+}
+nav{ /*estilo menú de navegación*/
+    z-index: 1000; /*prioridad de superposición*/
+}
+menu{
+    background-color: rgba(87, 50, 1, 0.106);
+    border: #6d2a08a2 solid;
+    width: 35%;
+    padding: 10px 2px 10px 30px;  /* arriba, derecha, abajo, izquierda */
+    margin-left: 2%; /*margen a la izquierda del texto*/
+}
+.menu_bar{
+    display: none; /*Desaparece icono menu*/
+}
+.menunavul{
+    list-style: none; /*quitar estilos predeterminados*/
+    padding: 0;     /*quitar borde de bloque*/
+    margin: auto; /*ajustar margenes de bloque*/
+    text-align: center;
+    background: rgba(87, 50, 1, 0.137); 
+    height: 20%;  /*alto de bloque*/
+    line-height: 15px;
+    border-bottom: 4px solid rgb(71, 2, 2);/*grosor y color de borde del header en la parte inferior*/ 
+    border-top: 4px solid rgb(71, 2, 2);    /*grosor y color de borde del header en la parte superior*/  
+}
+.menunavul li {/*solo para la lista ordenada li del menu*/
+    display: inline-block; /*poner a lo largo cada texto*/
+    text-align: center;    
+    position: relative; /*posicion según entorno*/
+}
+.menunavul li a { /*modificando links dentro de menu*/
+    padding: 35px; 
+    display: block; /*mostrar bloque y al 100%*/
+    text-decoration: none; /*quitar estilo predeterminado*/
+}
+.menunavul li a:hover { /*modificando links pasando mouse*/
+    background: rgb(71, 2, 2);
+}
+.menunavul li a span{
+    margin-right: 10px;    /*margen a la derecha del texto*/
+}
+.menunavul li a:hover .children{ /*modificando links pasando mouse*/
+    display: block;
+    background: rgb(71, 2, 2);
+}
+.menunavul li:hover .children{
+    display: block;
+}
+.menunavul li .children{ /*modificando links pasando mouse*/
+    display: none; /*ocultar bloques*/
+    background-color: #b05e00;
+    position: absolute; /*posicion fija sin importar cambios en entorno*/
+    width: 150%;
+    z-index: 1000;
+}
+.menunavul li .children li{
+    display: block;
+    overflow: hidden; /*ocultar texto que no este entre el bloque establecido*/
+    border-bottom: 1px solid rgb(71, 2, 2 );
+}
+.menunavul li .children li a{
+    display: block;
+}
+.menunavul li .children li a span{
+    float: right; /*posicionamiento de span de submenu*/
+    position: relative;
+    top: 3px; /*posicionamiento de span de submenu parte de arriba*/
+    margin-right: 0; /*posicionamiento de span de submenu a la derecha*/
+    margin-left: 10px; /*posicionamiento de span de submenu a la izquierda*/
+}
+.menunavul li .caret{
+    position: relative;
+    top: 3px; /*espacio entre el treto y el borde siperior*/
+    margin-left: 10px;
+    margin-right: 0px;
+}
+#content{
+    width: calc(90% - 100px); /*ancho de margen */
+    background: white;
+    margin: 0px auto; /*centrar margen*/
+    border: 1px solid rgba(76, 76, 57, 0.178);;  /*borde de margen para guiar*/
+    padding: 50px;
+}
+footer{/*estilo pie de pagina*/
+    background: rgb(53, 0, 0);
+    color: white;
+    text-align: center;
+    height: 70px;           /*ancho vertical*/
+    line-height: 70px; 
+}
+.videocss{
+    top: 20px;
+    display: flex;
+    justify-content: center; /*centra elementos en el eje principal(fila)*/
+    align-items: center; /*centra elementos verticalmente*/
+}
+
+.configuracion1 {
+	position: relative;	
+	top: 20px;
+	margin:auto;  /* margen igual a izquierda y derecha */
+	font-weight: normal;
+	text-align: justify;
+    margin-bottom:20px;
+}
+.configuracion2 {
+	position: relative;
+	max-width:640px;
+	top: 20px;
+	box-shadow: 15px 15px 5px 0 rgba(0, 0, 0, 0.5); /* r, g, b, alfa (transparencia) sombra*/
+	margin: auto;
+}
+.configuracion3 {
+	position: relative;
+	float: left;
+	top: 20px;
+	box-shadow: 5px 5px 5px 0 rgba(0, 0, 0, 0.5); /* r, g, b, alfa (transparencia) */
+	margin-right: 20px;
+	margin-bottom: 30px;
+}
+.configuracion4 {
+	position: relative;
+	float: right;
+	top: 20px;
+	box-shadow: 5px 5px 5px 0 rgba(0, 0, 0, 0.5); /* r, g, b, alfa (transparencia) */
+	margin-left: 20px;
+    margin-right: 20px;
+	margin-bottom: 30px;
+}
+.configuracion5 {
+	position: relative;	
+	top: 20px;
+    float: right;
+	margin:auto;  /* margen igual a izquierda y derecha */
+	font-weight: normal;
+	text-align: justify;
+    margin-bottom:20px;
+}
+th {    /* estilo para los encabezados de la tabla */ 
+	background-color: rgb(71, 2, 2);
+	color: white;
+	font-weight: normal;
+	text-align: center;
+	padding: 10px 6px 4px 10px;  /* arriba, derecha, abajo, izquierda */
+	border-style:outset; /* borde bicelado */
+	border-color: rgb(71, 2, 2);
+}
+td {       /* estilo para las celdas de la tabla */ 
+	background-color: #7a552a8c;
+	color: white;
+	padding: 10px 18px 10px 10px;  
+}
+
+
+@media only screen and (max-width:1200px){ /*800-1200*/
+    body{
+        padding-top: 80px; /*espacio entre menu y texto body*/
+        background: rgba(134, 77, 1, 0.137);
+    }
+    header{
+        border-top: 4px solid rgb(130, 0, 0); 
+    }
+    a{
+        color: rgb(130, 0, 0);
+    }
+    .menunavul{
+        border-bottom: 4px solid rgb(130, 0, 0);
+        border-top: 4px solid rgb(130, 0, 0);
+    }
+    .menu_bar{
+        display: block;/*mostrar menu */
+        width: 100%;
+        position: fixed; /*Menu vertical*/
+        top: 0; /*Para que menu se pegue arriba*/
+        background-color: rgb(130, 0, 0);
+        z-index: 2000;
+    }
+    .menunavul li a:hover { /*modificando links pasando mouse*/
+        background: rgb(130, 0, 0);
+    }
+    .menunavul li a:hover .children{ /*modificando links pasando mouse*/
+        background: rgb(130, 0, 0);
+    }
+    .menunavul li .children li{
+        border-bottom: 1px solid rgb(130, 0, 0 );
+    }
+    .menu_bar .bt_menu {
+        display: block; /*mostrar bloque*/
+        padding: 20px; /*separacion de arriba de 20px*/
+        color: aliceblue; /*Color de texto menu*/
+        overflow: hidden; 
+        font-size: 25px; /*Tamaño de  la fuente*/
+        font-weight: bold; /*delinear*/
+        text-decoration: none; /*quitar formato predeterminado*/
+    }
+    .menu_bar span {
+        float: right;/*corre menu a la derecha*/
+        font-size: 40px; /*agranda el tamaño del icono menu*/
+    }
+    nav{
+        width: 100%; /*menu abarca toda la pantalla al mostrar*/
+        height: calc(100%-80px);/*Altura de menu y se calcula para que cuando expanda el menu no oculte parte de las ultimas opciones del menu devido al bloque de menu_bar*/
+        position: fixed; /*menu vertical*/
+        right: 100%; /*posiciona toalmente a la izquierda el menu*/
+        margin: 0;
+        background-color: azure;        
+    }
+    .menunavul li{
+        border-bottom: 1px solid rgb(255, 255, 255);
+    }
+    .menunavul li a{
+        display: block; /*muestra y abarca 100% de ancho*/
+    }
+    .menunavul li:hover .children {
+        display: none;
+    }
+    .menunavul li .children {
+        width: 100%;
+        position: relative;
+        margin-left: 20px;
+    }
+    .menunavul li .caret {
+        float: right;
+    }
+    footer{
+        background: rgb(130, 0, 0);
+    } 
+}
+@media only screen and (max-width:800px){
+
+    body{
+        padding-top: 80px; /*espacio entre menu y texto body*/
+        background: rgba(134, 77, 1, 0.137);
+    }
+    a{
+        color: rgb(92, 0, 0);
+    }
+    header{
+        border-top: 4px solid rgb(92, 0, 0); 
+    }
+    menu{
+        width: 50%;
+    }
+    .menunavul{
+        
+        border-bottom: 4px solid rgb(92, 0, 0);
+        border-top: 4px solid rgb(92, 0, 0);
+    }
+    .menu_bar{
+        display: block;/*mostrar menu */
+        width: 100%;
+        position: fixed; /*Menu vertical*/
+        top: 0; /*Para que menu se pegue arriba*/
+        background-color: rgb(92, 0, 0);
+        z-index: 2000;
+    }
+    .menu_bar .bt_menu {
+        display: block; /*mostrar bloque*/
+        padding: 20px; /*separacion de arriba de 20px*/
+        color: aliceblue; /*Color de texto menu*/
+        overflow: hidden; 
+        font-size: 25px; /*Tamaño de  la fuente*/
+        font-weight: bold; /*delinear*/
+        text-decoration: none; /*quitar formato predeterminado*/
+    }
+    .menu_bar span {
+        float: right;/*corre menu a la derecha*/
+        font-size: 40px; /*agranda el tamaño del icono menu*/
+    }
+    nav{        
+        width: 85%; /*menu no abarca toda la pantalla para entrever algo de texto*/
+        height: calc(100%-80px);/*Altura de menu y se calcula para que cuando expanda el menu no oculte parte de las ultimas opciones del menu devido al bloque de menu_bar*/
+        position: fixed; /*menu vertical*/
+        right: 100%; /*posiciona toalmente a la izquierda el menu*/
+        margin: 0;
+        background-color: azure;        
+    }
+    .menunavul li{
+        display: block; /*muestra y abarca 100% de ancho*/
+        border-bottom: 1px solid rgb(255, 255, 255);
+        padding: 0px 0px 0px 0px;  /* arriba, derecha, abajo, izquierda */
+    }
+    .menunavul li a{
+        display: block; /*muestra y abarca 100% de ancho*/
+    }
+    .menunavul li a:hover{
+        background: rgb(92, 0, 0);
+    }
+    .menunavul li:hover .children {
+        display: none;
+    }
+    .menunavul li a:hover .children{ /*modificando links pasando mouse*/
+        background: rgb(92, 0, 0);
+    }
+    .menunavul li .children {
+        width: 100%;
+        position: relative;
+        margin-left: 20px;
+    }
+    .menunavul li .children li{
+        border-bottom: 1px solid rgb(92, 0, 0 );
+    }
+    .menunavul li .caret {
+        float: right;
+    }
+    #content{
+         width: 70%;
+         margin: auto;
+    }
+    p{
+        font-size: larger;
+        width: 100%;
+        line-height: 1.7;
+    }
+    footer{
+        background: rgb(92, 0, 0);
+    }    
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!--Juan Esteban Bustos Rodriguez-->
+<!--Ingenieria Electronica-->
+<!--jbustosr@unal.edu.co-->
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta lang="es">
+        <meta name="keywords" content="violin, luthier, origen violin, como hacer violin, partes violin"/>
+        <title>
+            Violin Blog.            
+        </title>
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-sacale=1.0, minimum-sacale=1.0"> <!--para que funcione menu responsive en dispositivo movil-->
+        <link href="estilos.css" rel="stylesheet" type="text/css">
+        <link rel="stylesheet" href="fonts.css">
+        <script src="http://code.jquery.com/jquery-latest.js"></script>
+        <script src="main.js"></script>
+    </head>
+    <body>
+        <div class="menu_bar">
+            <a href="#" class="bt_menu"> <span class="icon-menu"></span> Menu</a>
+        </div> 
+        <a href="index.html"><center><img src="imagenes/Logo.png" alt="Logo" width="25%"></center></a> 
+        <nav>
+            <ul class="menunavul">
+                <li><a class="botonMenu1" href="p1.html" target="_self"><span class="icon-book"></span> Contexto</a></li>
+                <li><a class="botonMenu2" href="p2.html" target="_self"><span class="icon-feather"></span> Origen</a></li>
+                <li class="sub_menu">
+                    <a class="botonMenu1" href="#"><span class="icon-brush"></span>Paso a paso<span class="caret icon-chevron-down"></span></a>
+                    <ul class="children">
+                        <li><a href="p4.html" target="_self">Inicio <span class="icon-bookmark"></span></a></li>
+                        <li><a href="https://www.unprofesor.com/musica/partes-del-violin-3970.html" target="_blank">Mayor información<span class="icon-bookmark"></span></a></li> 
+                    </ul>
+                </li>
+                <li><a class="botonMenu1" href="p3.html" target="_self"><span class="icon-layers"></span> Partes</a></li>
+                <li><a class="botonMenu1" href="p5.html" target="_self"><span class="icon-shop"></span> Tabla ventas</a></li>
+                <li><a class="botonMenu2" href="p7.html" target="_self"><span class="icon-map"></span> MP Luthiers </a></li>
+                <li><a class="botonMenu2" href="p6.html" target="_self"><span class="icon-network"></span> Bibliografía</a></li>            
+            </ul>
+        </nav>
+        <img src="imagenes/imintro.jpg" width="100%" alt="imagen inicio"/>
+        <a name="inicio"></a>     
+        <main id="content"> 
+            <!--Boton para cambiar idioma de la página-->
+            <p id="textoen2">Press the button to change to English <button onclick="IdiomaInglesp1()" class="botonidiom"><span class="icon-language"></span></button></p>          
+            <h1 id="textoen3">CÓMO SE HACE UN VIOLÍN ACÚSTICO ARTESANAL</h1><!--función con la fuente mas grande para título-->
+            <p id="textoen4">
+                Dicen que para construir un violín acústico de manera artesanal un luthier necesita aproximadamente 200 horas de trabajo. Aunque el cálculo es bastante acertado, lo cierto es que este tiempo varía en función de muchos factores. <br>
+
+                La fabricación de un violín acústico se hace por fases y se emplean unas técnicas determinadas. Aunque actualmente, los luthieres pueden ver facilitado su trabajo gracias a algunas máquinas, en esencia el proceso es el mismo que utilizaban en la época dorada de la luthería europea, luthieres como Antonio Stradivari, Andrea Guarneri, Nicolò Amati, Jacob Stainer, la familia Tielke o la familia Klotz, entre otros muchos.
+            </p>
+            <h2 id="textoen5">VIOLÍN ACÚSTICO ARTESANAL</h2><!--función para subtitulo con tamaño de fuente segundo menor-->
+            <p id="textoen6">
+                A continuación vemos qué es un violín acústico artesanal conocido como violín de luthier y explicaremos, de manera simplificada, cuáles son los pasos o fases para construir un violín.
+            </p>
+            <h3 id="textoen7">QUÉ ES UN VIOLÍN ACÚSTICO</h3> <!--función para subtitulo para fuente tercer tamaño menor-->
+            <p id="textoen8">
+                Los instrumentos pueden ser acústicos o electrónicos. Básicamente, ambos tipos de instrumentos se tocan igual, aunque su diferencia clave puede provocar algunas variaciones en la técnica. Sin embargo, esta diferencia clave no es el diseño del instrumento, sino la forma en la que se propaga el sonido. De hecho, la diferencia en el diseño se debe a esta característica: <br>
+
+                Los instrumentos acústicos necesitan una caja de resonancia para proyectar el sonido, mientras que los instrumentos electrónicos necesitan elementos electrónicos para proyectar su sonido, a veces incluso para producirlo. <br>
+
+                En el caso de los violines acústicos, la caja de resonancia es fundamental para conseguir un sonido potente y hermoso. En el sonido que se proyecta influyen, entre otros factores, el diseño de la caja, el diseño de las efes, el tipo de madera y el grosor y calibración de las maderas. <br>
+
+                Los violines eléctricos, por su parte, aunque tienen cuerdas que se frotan con un arco, igual que los acústicos, sacan su sonido a través de un amplificador, por lo que la caja de resonancia se sustituye por un cuerpo macizo o de imitación, y deja pie a la imaginación del luthier para darle la forma que desee, más clásica o más innovadora.                
+            </p>
+
+            <p id="textoen11">Para observar la diferencia entre el violin electrico y acústico en la siguiente imagen <b> haga click </b> .</p>
+            <div class="videocss">
+            <img id="fotoacel" onclick="intercambiarfoto()" src="imagenes/violacust.png" width="30%" alt="partes del violin"/>
+            </div>
+            <h3 id="textoen9">QUÉ ES UN VIOLÍN ARTESANAL</h3>
+            <p id="textoen10">
+                Prácticamente, el 90% de un violín se puede hacer de manera mecánica. Cortar las maderas, calibrar las tapas o barnizar el instrumento, entre otras cosas, se puede hacer casi sin tocar la materia prima. <br>
+
+                Pero cuando hablamos de violín artesanal nos referimos a un instrumento hecho completamente a mano, sin máquinas que sustituyan el trabajo del luthier. Evidentemente, los luthieres de hoy utilizan herramientas avanzadas para acelerar el trabajo y mejorar los resultados, pero nunca esas máquinas les sustituyen a ellos.
+            </p>
+
+            
+        </main>
+        <footer>
+            &copy; Juan Esteban Bustos 2023
+        </footer>
+    </body>
+</html>
